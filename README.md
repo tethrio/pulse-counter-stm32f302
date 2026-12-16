@@ -64,3 +64,5 @@ The firmware builds with no compiler warnings. CI builds it on every change.
 The application code (`Src/main.c` user sections, `Src/SevenSegment.c`, `Inc/SevenSegment.h`) is
 MIT, see `LICENSE`. The STM32 HAL, CMSIS and CubeMX-generated parts keep the STMicroelectronics and
 Arm licences in their file headers.
+
+Follow Tethrio on [LinkedIn](https://www.linkedin.com/company/145337401/).
